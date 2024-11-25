@@ -1,3 +1,4 @@
+import lib.session
 import gradio as gr
 import os
 from modelscope.pipelines import pipeline
